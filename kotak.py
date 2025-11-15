@@ -3,4 +3,4 @@ def persegi(s):
 
 print(persegi(5))
 
-print("piton")
+print("piton indra")
